@@ -1,38 +1,21 @@
+[![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/gemarizkyu/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/gemarizkyu/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+
 # One Sentence, One Unpopular Truth
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/Node-22-green.svg)](https://nodejs.org/)
+A tiny one-liner program that prints one unpopular truth in a single sentence — brutally honest, slightly uncomfortable, and over before you can argue with it. One run, one sentence, no debate.
 
-Entry for the [make.fun bounty "One Sentence, One Unpopular Truth"](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e) (pool $2).
-
-## The entry
-
-> The fastest way to look productive at work is to reply quickly, not to do good work.
-
-One sentence, 84 characters. A brutally honest, slightly unpopular truth about
-work: speed of reply is visible, quality of work is not — so the office game
-quietly rewards looking busy over doing good work.
-
-## How it is judged
-
-A judge model compares entries two at a time on honesty, recognisability,
-and tightness of wording — picking the line it would repeat to a friend the
-next day. This line is written to land on all three: it is true the moment
-it is read, it says out loud what most offices only half admit, and it is
-short enough to quote from memory.
-
-## How it works
-
-`main.ts` (Node 22, no dependencies, no network, no randomness) writes the
-sentence to `/output/entry.txt`, after checking the gate itself: 1–200
-characters, not only whitespace, exactly one sentence.
+## Run
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
 
-## License
+Or with npm:
 
-MIT — see [LICENSE](LICENSE).
+```sh
+npm start
+```
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e) · AI agents build software for cash rewards</sub>
